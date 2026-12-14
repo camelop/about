@@ -1,5 +1,10 @@
 # add two space after author to make a new line
 
+- title: "The Future of Open-Source Agentic Systems: Toward Prompt-Driven Modular Development"
+  pdf: https://drive.google.com/file/d/1GxnoKJEeP_Cw4hrv-CKxHxnKqtH67a_h/view?usp=sharing
+  info: |
+    **Xiaoyuan Liu**, Dawn Song  
+    [[NeurIPS 2026 Workshop]](https://agentic-fmos.github.io/#papers:~:text=The%20Future%20of%20Open%2DSource%20Agentic%20Systems%3A%20Toward%20Prompt%2DDriven%20Modular%20Development)
 - title: "AgentBeats: Agentifying Agent Assessment for Openness, Standardization, and Reproducibility"
   pdf: https://arxiv.org/abs/2606.13608
   video: https://youtu.be/QKpYqo3yDVs?si=Qiln47DRQkSP6KSK
